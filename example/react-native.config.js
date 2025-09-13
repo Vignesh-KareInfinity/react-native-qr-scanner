@@ -8,8 +8,13 @@ module.exports = {
     },
   },
   dependencies: {
+    'react-native-safe-area-context': {
+      platforms: {
+        android: null,
+      },
+    },
     [pkg.name]: {
-      root: path.join(__dirname, '..'),
+      root: path.jogitin(__dirname, '..'),
       platforms: {
         // Codegen script incorrectly fails without this
         // So we explicitly specify the platforms with empty object
